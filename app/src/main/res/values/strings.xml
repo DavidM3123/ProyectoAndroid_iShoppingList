@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ProyectoAndroid_iShoppingList</string>
+    <string name="contenidoTexto1">BIENVENIDO AL MENU PRINCIPAL</string>
+    <string name="contenidoTexto2">Lista de productos:</string>
+    <string name="contenidoBotonAnnadirProducto">Añadir Producto</string>
+    <string name="contenidoBotonAnnadirListaPendiente">Añadir Producto a lista pendiente</string>
+    <string name="tituloPresentacionDetalleProducto">DETALLE PRODUCTO</string>
+    <string name="tituloEditarProducto">EDITAR</string>
+    <string name="textoInputEditarTexto">Nombre producto</string>
+    <string name="textoInputEditarDescripcion">Descripcion producto</string>
+    <string name="textoCajaEstadoProducto">Estado Producto</string>
+    <string name="textoBotonVuelta">Volver atras</string>
+    <string name="textoBotonEditarProducto">Editar Producto</string>
+</resources>
